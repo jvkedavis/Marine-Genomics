@@ -26,6 +26,13 @@ The third workshop documents a completed metagenomics workflow, including read i
 - [Workshop analysis (R Markdown)](03_metagenome_assembly.Rmd)
 - [Completed HTML report](03_metagenome_assembly.html)
 
+### Workshop 4 — The Metagenome of Black Band Disease
+
+This workshop is documented in a separate repository. The combined report brings together all six stages of the analysis and their results.
+
+- [Workshop 4 repository](https://github.com/jvkedavis/Black-Band-Disease-Metagenomics)
+- [Combined HTML report](https://github.com/jvkedavis/Black-Band-Disease-Metagenomics/blob/main/index.html)
+
 ## Repository structure
 
 - `01_command_line.Rmd`, `02_genome_assembly.Rmd`, `03_metagenome_assembly.Rmd` — workshop notes and commands

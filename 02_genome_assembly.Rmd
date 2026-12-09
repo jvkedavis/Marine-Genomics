@@ -138,11 +138,11 @@ However, fewer contigs do not necessarily indicate a more accurate or complete g
 
 ![Flye assembly graph at 20× sequencing coverage](images/Flye_20z_assembly_graph.png)
 
-### Flye 6× assembly graph coloured by sequencing depth
+### Flye 6× assembly graph colored by sequencing depth
 
 ![Flye 6× assembly graph showing sequencing depth and a potential repetitive region](images/graph.png)
 
-The Flye assembly graphs were visualised using Bandage to compare genome assembly structure at 6× and 20× sequencing coverage.
+The Flye assembly graphs were visualized using Bandage to compare genome assembly structure at 6× and 20× sequencing coverage.
 
 **6× assembly:** The assembly graph contained 83 nodes and 17 edges, with a total graph length of 5,191,743 bp. The graph was highly fragmented, with numerous disconnected sequences and a branching structure. One node within this structure (`edge_11`) was 5,242 bp long and had a sequencing depth of 43×, substantially higher than the expected 6× coverage. Its elevated depth and multiple connections suggest that it may represent a collapsed repetitive region.
 
